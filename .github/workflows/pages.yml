@@ -2,7 +2,7 @@ name: Deploy website
 on:
   push:
     branches: [main]
-    paths: ['site-*.zip', '.github/workflows/pages.yml']
+    paths: ['site-17.zip']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,8 @@ jobs:
       - name: Build website
         run: |
           mkdir site
-          for archive in site-*.zip; do unzip -q "$archive" -d site; done
+          cat site-*.zip > /tmp/site.zip
+          unzip -q /tmp/site.zip -d site
           cd site
           npm ci
           npm run build
