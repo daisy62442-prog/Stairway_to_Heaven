@@ -1,0 +1,342 @@
+================================================================================
+EPITAPH ARCHIVE — 来源记录
+================================================================================
+生成日期：2026-12-09
+访问日期：全部为 2026-12-09（本会话检索当日）
+说明：同一来源被多条语料引用时在此合并记录，避免重复。
+
+来源类型缩写：
+  DICT  = 辞书 / 百科全书
+  ARCH  = 档案 / 数据库 / 公版文献
+  ACAD  = 学术文献 / 研究论文
+  PRESS = 报刊 / 新闻
+  SITE  = 文化 / 纪念类网站
+
+--------------------------------------------------------------------------------
+
+【S-01】
+语料 ID：0001、0002、0003、0009、0010、0026、0041、0042、0043、0048、0076、0115
+网页标题：Oxford Reference — Epitaphs
+URL：https://www.oxfordreference.com/display/10.1093/acref/9780191866692.001.0001/q-oro-ed6-00004205
+来源类型：DICT
+可信度：高（牛津学术辞书，铭文文本经编校）
+
+【S-02】
+语料 ID：0049、0050、0051、0085、0086、0087、0088、0089、0110、0111
+网页标题：Chronicles of the Tombs（Pettigrew 编，公版墓志铭集）
+URL：https://archive.org/download/chroniclesoftomb00pettuoft/chroniclesoftomb00pettuoft.pdf
+来源类型：ARCH
+可信度：高（19 世纪权威墓志铭选集，收录拉丁/中世纪铭文）
+
+【S-03】
+语料 ID：0058、0059、0060、0105
+网页标题："Here Lies": A Collection of Ancient and Modern, Humorous and Queer Inscriptions
+URL：https://archive.org/stream/hereliesbeingac00howegoog/hereliesbeingac00howegoog_djvu.txt
+来源类型：ARCH
+可信度：中（19 世纪幽默墓志铭选集，多为辑录，含民间杜撰成分）
+
+【S-04】
+语料 ID：0012、0013、0014、0083、0093
+网页标题：Wikipédia — Épitaphe
+URL：https://fr.wikipedia.org/wiki/Épitaphe
+来源类型：DICT
+可信度：中高（法语维基，汇集法语墓志铭，需与其他来源交叉验证）
+
+【S-05】
+语料 ID：0025
+网页标题：Wikisource — Παλατινή Ανθολογία VII/249（西摩尼得斯）
+URL：https://el.wikisource.org/wiki/Παλατινή_Ανθολογία/VII/249_Σιμωνίδου
+来源类型：ARCH
+可信度：高（《希腊诗集》原文，希腊语源文本）
+
+【S-06】
+语料 ID：0053、0054、0055
+网页标题：Greek Anthology, Book 7（ToposText）
+URL：https://topostext.org/work/533
+来源类型：ARCH
+可信度：高（《希腊诗集》卷七学术整理版）
+
+【S-07】
+语料 ID：0011
+网页标题：Wikipedia — Oscar Wilde's tomb
+URL：https://en.wikipedia.org/wiki/Oscar_Wilde%27s_tomb
+来源类型：DICT
+可信度：高（维基百科专门条目，含雕塑师与铭文细节）
+
+【S-08】
+语料 ID：0025
+网页标题：Wikipedia — Battle of Thermopylae（Epitaph of Simonides 节）
+URL：https://en.wikipedia.org/wiki/Battle_of_Thermopylae
+来源类型：DICT
+可信度：高（含希罗多德 7.228 原文与变体考据）
+
+【S-09】
+语料 ID：0005、0080、0101
+网页标题：Wikiquote — Epitaphs
+URL：https://en.wikiquote.org/wiki/Epitaphs
+来源类型：DICT
+可信度：中高（维基语录，汇集墓志铭引文，需逐条核实）
+
+【S-10】
+语料 ID：0039、0078、0079
+网页标题：LoveToKnow — 50+ Famous Epitaphs
+URL：https://best.lovetoknow.com/life/grief-loss/50-famous-epitaphs-what-makes-them-unique
+来源类型：SITE
+可信度：中（大众科普网站，文本与主流来源一致）
+
+【S-11】
+语料 ID：0036
+网页标题：The Observer / The Guardian — The last word in famous epitaphs
+URL：https://www.theguardian.com/theobserver/2007/aug/26/features.magazine17
+来源类型：PRESS
+可信度：高（英国主流报刊）
+
+【S-12】
+语料 ID：0037
+网页标题：Huffington Post UK — The Nation's Favourite Epitaph
+URL：https://www.huffingtonpost.co.uk/2012/05/18/last-words-epitaphs-spike-milligan-one-last-tweet_n_1526699.html
+来源类型：PRESS
+可信度：高（含盖尔语铭文与教区争议细节）
+
+【S-13】
+语料 ID：0038
+网页标题：HowStuffWorks — 20 Memorable Epitaphs
+URL：https://people.howstuffworks.com/11-memorable-epitaphs.htm
+来源类型：SITE
+可信度：中（大众网站，与主流来源一致）
+
+【S-14】
+语料 ID：0061
+网页标题：The New York Times — Ancient Epitaphs and the Humor in Them（1910）
+URL：https://www.nytimes.com/1910/09/18/archives/ancient-epitaphs-and-the-humor-in-them.html
+来源类型：PRESS
+可信度：中（1910 年报刊辑录，民间材料性质）
+
+【S-15】
+语料 ID：0060、0106、0108
+网页标题：PapersPast（新西兰）— Graveyard Humour（1930）
+URL：https://paperspast.natlib.govt.nz/newspapers/AS19300913.2.200
+来源类型：PRESS
+可信度：中（1930 年报刊辑录，民间材料性质）
+
+【S-16】
+语料 ID：0016
+网页标题：Der Bär（1899）— 柏林墓碑铭文考察
+URL：https://digital.zlb.de/viewer/api/v1/records/34046307_1899/files/plaintext/Der_Baer_25.1899_076100.xml
+来源类型：ARCH
+可信度：高（1899 年柏林地方志，记录德语墓碑引用诗句）
+
+【S-17】
+语料 ID：0017
+网页标题：Heidelberg 大学数字化艺术史文献（1914，贡德罗德墓志铭）
+URL：https://digi.ub.uni-heidelberg.de/diglitData/tmp/pdf/kk1914__p0159-0218.pdf
+来源类型：ACAD
+可信度：高（1914 年艺术史学术文献）
+
+【S-18】
+语料 ID：0071
+网页标题：Literaturportal Bayern — 德语作家墓地
+URL：https://www.literaturportal-bayern.de/ortelexikon?task=lpbplace.default&id=908
+来源类型：SITE
+可信度：中高（巴伐利亚文学门户）
+
+【S-20】
+语料 ID：0023、0027
+网页标题：Courtauld Institute / Paul Holberton — Petrarch、Dante、Boccaccio 墓志铭研究
+URL：https://assets.courtauld.ac.uk/wp-content/uploads/2016/11/31140853/5.-Palozzi-Revisiting-The-Monument-CBO.pdf
+来源类型：ACAD
+可信度：高（考陶尔德学院学术研究）
+
+【S-22】
+语料 ID：0024
+网页标题：Ausilioteca Firenze — Santa Croce / Foscolo
+URL：https://www.ausiliotecafirenze.org/facilefacile/scheda.php?schermata_id=318
+来源类型：SITE
+可信度：中高（佛罗伦萨文化机构，圣十字圣殿介绍）
+
+【S-23】
+语料 ID：0015
+网页标题：The New Yorker — Marble Stories（1986，拉雪兹公墓）
+URL：https://www.newyorker.com/magazine/1986/10/27/marble-stories
+来源类型：PRESS
+可信度：高（《纽约客》特稿）
+
+【S-24】
+语料 ID：0008、0020
+网页标题：Nature — Science in Westminster Abbey
+URL：https://www.nature.com/articles/108437a0.pdf
+来源类型：ACAD
+可信度：高（《自然》期刊）
+
+【S-25】
+语料 ID：0019、0022、0034
+网页标题：Página/12 — Epitafios（科学家墓志铭综述）
+URL：https://www.pagina12.com.ar/diario/suplementos/futuro/13-459-2003-05-24.html
+来源类型：PRESS
+可信度：中高（阿根廷主流报刊科普专栏）
+
+【S-26】
+语料 ID：0096、0097
+网页标题：De Groene Amsterdammer — Filosofen in het graf
+URL：https://www.groene.nl/artikel/filosofen-in-het-graf
+来源类型：PRESS
+可信度：中高（荷兰周刊，哲学家墓地专题）
+
+【S-27】
+语料 ID：0018
+网页标题：Manchester 大学 — Kant 墓志铭研究（Mühlpfordt 1999）
+URL：https://users.manchester.edu/facstaff/ssnaragon/kant/Texts/Mühlpfordt1999.pdf
+来源类型：ACAD
+可信度：高（康德研究学术文献）
+
+【S-28】
+语料 ID：0047
+网页标题：sedmitza.ru — 圣彼得堡墓地史
+URL：https://sedmitza.ru/text/411011.html
+来源类型：SITE
+可信度：中（宗教文化网站，陀氏墓资料）
+
+【S-29】
+语料 ID：0075
+网页标题：Пушкинский дом — 俄语诗体墓志铭研究（1998）
+URL：http://lib2.pushkinskijdom.ru/Media/Default/PDF/Person/Русская стихотворная эпитафия.1998.pdf
+来源类型：ACAD
+可信度：高（普希金之家学术文献）
+
+【S-30】
+语料 ID：0007
+网页标题：Google Books — A Collection of Epitaphs and Monumental Inscriptions
+URL：https://books.google.no/books?id=V1ACAAAAQAAJ&pg=PA322
+来源类型：ARCH
+可信度：高（公版墓志铭集，含富兰克林铭文全文）
+
+【S-31】
+语料 ID：0090
+网页标题：US Modernist — Père Lachaise 游记（1939）
+URL：https://www.usmodernist.org/ARUK/ARUK-1939-10.pdf
+来源类型：ARCH
+可信度：中（1939 年游记，含缪塞墓描写）
+
+【S-32】
+语料 ID：0052
+网页标题：The New Monthly Magazine — 拜伦墓志铭史料
+URL：https://books.google.com/books/download/The_New_Monthly_Magazine_and_Literary_Jo.pdf?id=xRw8AQAAMAAJ
+来源类型：ARCH
+可信度：中高（19 世纪期刊，拜伦墓铭文记录）
+
+【S-33】
+语料 ID：0107
+网页标题：Grave Matters（墓志铭专书）
+URL：https://books.google.com.sg/books/about/Grave_Matters.html?id=yaZr7G5ehAoC
+来源类型：ARCH
+可信度：中（墓志铭专书，录康涅狄格州墓碑）
+
+【S-34】
+语料 ID：0104
+网页标题：Google Books — Mrs. Jones's Evening Party（辑录讽刺墓志铭）
+URL：https://books.google.no/books?pg=PA134&id=TwkCAAAAQAAJ
+来源类型：ARCH
+可信度：中（19 世纪辑录，讽刺墓志铭）
+
+【S-36】
+语料 ID：0028
+网页标题：CCTV — 维也纳中央公墓（音乐家墓）
+URL：https://www.cctv.com/world/lanmu/20021216/100351_1.shtml
+来源类型：SITE
+可信度：中（中文媒体，与德文来源一致）
+
+--------------------------------------------------------------------------------
+来源记录结束
+================================================================================
+
+
+================================================================================
+来源记录补充 —— 扩充条目（ID 0116 — 0141）
+================================================================================
+访问日期：2026-12-10
+
+【S-37】
+语料 ID：0116
+网页标题：Wikipedia — Walter Savage Landor（自撰墓志铭）
+URL：https://en.wikipedia.org/wiki/Walter_Savage_Landor
+来源类型：DICT　可信度：高（自撰墓志铭文本有文献佐证）
+
+【S-38】
+语料 ID：0117
+网页标题：Wikipedia — Joseph Conrad（墓地与墓志铭）
+URL：https://en.wikipedia.org/wiki/Joseph_Conrad
+来源类型：DICT　可信度：高（斯宾塞诗句墓碑为英国二级保护建筑）
+
+【S-39】
+语料 ID：0118
+网页标题：Mapcarta / France 3 Régions — 兰波墓
+URL：https://mapcarta.com/fr/N3710471012
+来源类型：SITE　可信度：高（墓碑铭文有照片佐证）
+
+【S-40】
+语料 ID：0119
+网页标题：Westminster Abbey — Dylan Thomas 纪念石
+URL：https://www.westminster-abbey.org/abbey-commemorations/commemorations/dylan-thomas
+来源类型：ARCH　可信度：高（西敏寺官方档案）
+
+【S-41】
+语料 ID：0120
+网页标题：The New York Times — Books and Authors（1939）
+URL：https://www.nytimes.com/1939/07/23/archives/books-and-authors.html
+来源类型：PRESS　可信度：高（记载墓碑铭文选定过程）
+
+【S-42】
+语料 ID：0121
+网页标题：Salzburger Nachrichten / Wikiquote — Ingeborg Bachmann
+URL：https://de.wikiquote.org/wiki/Ingeborg_Bachmann
+来源类型：DICT　可信度：高（碑文出处明确，系 1959 年致辞）
+
+【S-43】
+语料 ID：0122
+网页标题：Neue Deutsche Biographie / Bibliobiel — Robert Walser 纪念石
+URL：https://www.deutsche-biographie.de/downloadPDF?url=sfz120801.pdf
+来源类型：ACAD　可信度：高（纪念石四行诗有档案佐证）
+
+【S-48】
+语料 ID：0127
+网页标题：withnews — 多磨灵园作家墓石
+URL：https://withnews.jp/article/f0150422000qq000000000000000G0010701qq000011887A/
+来源类型：SITE　可信度：中高（日本墓碑信息）
+
+【S-49】
+语料 ID：0128
+网页标题：Arquivo Distrital de Évora — 弗洛贝拉迁葬档案
+URL：https://adevr.dglab.gov.pt/wp-content/uploads/sites/4/2022/12/Roteiro-Turistico-Literario-Arquivo-Distrital-de-Evora.pdf
+来源类型：ARCH　可信度：中（迁葬仪式文书含诗句，碑刻文本待核）
+
+
+
+【S-57】
+语料 ID：0137
+网页标题：USA Today / The Free Library — Guffaws and Goodbyes（名人墓志铭专题）
+URL：https://www.thefreelibrary.com/Guffaws+and+Goodbyes-a0583144945
+来源类型：PRESS　可信度：高（墓碑铭文有照片佐证）
+
+【S-58】
+语料 ID：0138
+网页标题：放映週報 —《平易的深邃：小津破解小津神話》
+URL：https://funscreen.tfai.org.tw/article/5947
+来源类型：PRESS　可信度：高（圓覚寺墓碑仅刻「無」字，有照片）
+
+【S-59】
+语料 ID：0139
+网页标题：Russia Beyond — Andrei Tarkovsky: The filmmaker who saw an angel
+URL：https://www.rbth.com/articles/2012/04/05/andrei_tarkovsky_the_filmmaker_who_saw_an_angel_15259.html
+来源类型：PRESS　可信度：高（碑文「献给见过天使的人」有照片与文献佐证）
+
+【S-60】
+语料 ID：0140
+网页标题：Find a Grave — Stanley Kubrick（Memorial 7016）
+URL：https://www.findagrave.com/memorial/7016/stanley_kubrick
+来源类型：ARCH　可信度：高（墓碑铭文有照片佐证）
+
+【S-61】
+语料 ID：0141
+网页标题：The Guardian / The Observer — The last word in famous epitaphs
+URL：https://www.theguardian.com/theobserver/2007/aug/26/features.magazine17
+来源类型：PRESS　可信度：中（自拟墓志铭广为人知，但无墓无碑，属存疑）

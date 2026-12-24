@@ -1,0 +1,755 @@
+================================================================================
+THE UNWRITTEN EPITAPH ARCHIVE — 来源清单（Sources）
+================================================================================
+访问日期：2026-12-09（全部来源经 WebSearch/WebFetch 检索获得）
+可信度分级：A=权威（学术/官方/一级史料）；B=可靠（主流媒体/权威百科）；C=一般（地方媒体/纪念页/待考）
+================================================================================
+
+[0001 Socrates]
+- 标题：frente a las leyes de la ciudad…（萨尔瓦多大学哲学刊，论其葬地不明）
+  URL：https://repositorio.uca.edu.ar/bitstream/123456789/19031/1/socrates-endemoniado.pdf
+  类型：学术期刊；可信度：A
+- 标题：The International Journal of the Platonic Tradition（Luz 论文）
+  URL：https://philpapers.org/archive/LUZSTI.pdf
+  类型：学术论文；可信度：A
+
+[0002 Plato]
+- 标题：This Newly Deciphered Papyrus Scroll Reveals the Location of Plato's Grave
+  URL：https://www.smithsonianmag.com/smart-news/platos-elusive-grave-located-after-bionic-eye-penetrates-2000-year-old-papyrus-180984221/
+  类型：主流媒体；可信度：B
+- 标题：Descubren el lugar exacto de la tumba de Platón
+  URL：https://efe.com/cultura/2024-04-23/tumba-platon-filosofo-atenas/
+  类型：通讯社；可信度：B
+
+[0003 Aristotle]
+- 标题：Archaeologists doubt claims that Aristotle's tomb was found in Greece
+  URL：https://www.dailymail.co.uk/sciencetech/article-3619777/
+  类型：主流媒体；可信度：B
+- 标题：Arqueólogos griegos creen haber hallado la tumba de Aristóteles
+  URL：https://www.rtve.es/noticias/20160526/arqueologos-griegos-creen-haber-hallado-tumba-aristoteles/1352721.shtml
+  类型：主流媒体；可信度：B
+
+[0004 Heraclitus]
+- 标题：Life of Heraclitus（Loeb Classical Library）
+  URL：https://www.loebclassics.com/display/heracleitus_philospher-universe/1931/pb_LCL150.463.xml
+  类型：古典文献库；可信度：A
+- 标题：Harpers Dictionary of Classical Antiquities（Perseus）
+  URL：http://www.perseus.tufts.edu/hopper/ptext?doc=Perseus:text:1999.04.0062
+  类型：参考工具书；可信度：A
+
+[0005 Diogenes]
+- 标题：Diogenes（Wikipedia，Pausanias 载其墓）
+  URL：https://en.wikipedia.org/w/index.php?diff=1291544812
+  类型：百科；可信度：B
+- 标题：Diogenes Popularizes Cynicism（EBSCO Research Starters）
+  URL：https://www.ebsco.com/research-starters/religion-and-philosophy/diogenes-popularizes-cynicism
+  类型：学术参考；可信度：B
+
+[0006 Empedocles]
+- 标题：Diogenes Laertius, Vitae philosophorum 8.2.70-8.2.75
+  URL：https://cts.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/8.2.70-8.2.75
+  类型：古典文献库；可信度：A
+- 标题：Diogenes Laertius, Lives of the Eminent Philosophers
+  URL：https://archive.org/stream/AncientGreekAndRomanPhilosophyRhetoricOratory1600-1800/
+  类型：古籍扫描；可信度：A
+
+[0007 Pythagoras]
+- 标题：PYTHAGORAS'S TOMB FOUND（New York Times, 1907）
+  URL：https://www.nytimes.com/1907/05/05/archives/pythagorass-tomb-found-traces-of-the-philosophers-resting-place.html
+  类型：历史报纸；可信度：B
+- 标题：Mojsik, Arist. Rhet. 2.23.1398b and the cult of Pythagoras
+  URL：https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/4142/1/
+  类型：学术论文；可信度：A
+
+[0008 Epicurus]
+- 标题：1911 Encyclopædia Britannica, Epicurus
+  URL：https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Epicurus
+  类型：百科；可信度：B
+- 标题：Suda Encyclopedia
+  URL：https://topostext.org/work.php?work_id=240
+  类型：古代辞书；可信度：A
+
+[0009 Hypatia]
+- 标题：This brilliant philosopher was murdered by a mob
+  URL：https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria
+  类型：主流媒体；可信度：B
+- 标题：Silvia Ronchey, Ipazia. La vera storia
+  URL：http://www.silviaronchey.com/libri/1/23/IPAZIA-La-vera-storia/
+  类型：学术专著；可信度：A
+
+[0010 Laozi]
+- 标题：《史记·老子传》（殆知阁古典文献）
+  URL：https://daizhige.org/史藏/地理/水经注疏.html
+  类型：古籍；可信度：A
+- 标题：志载老君原在县东南三十五里…（识典古籍）
+  URL：https://www.shidianguji.com/mid-page/7391970357600682035
+  类型：古籍库；可信度：A
+
+[0011 Mozi]
+- 标题：重证据pk多宣传 鲁豫两地争"墨子故里"（中新网）
+  URL：https://www.chinanews.com.cn/zgqj/news/2009/12-21/2029354.shtml
+  类型：主流媒体；可信度：B
+- 标题：让你认识一个真实的墨子（中国墨子网·滕州）
+  URL：https://mozi.tengzhou.gov.cn/culture/25.html
+  类型：地方文化机构；可信度：C
+
+[0012 David Hume]
+- 标题：Notes and Queries, Series 11, Vol 4（录其墓铭全文）
+  URL：https://en.wikisource.org/w/index.php?title=Page:Notes_and_Queries_-_Series_11_-_Volume_4.djvu/232
+  类型：史料汇编；可信度：A
+- 标题：The Oxford Handbook of Hume
+  URL：https://philpapers.org/archive/RUSTOH-8.pdf
+  类型：学术专著；可信度：A
+
+[0013 Descartes]
+- 标题：Le crâne de Descartes… Musée de l'Homme（France Culture）
+  URL：https://www.radiofrance.fr/franceculture/podcasts/les-curieuses-histoires-du-museum/crane-de-descartes-1596-1650-penser-le-monde-autrement-9203910
+  类型：主流媒体；可信度：B
+- 标题：笛卡尔头颅今何在（人民网）
+  URL：http://m.people.cn/n4/0/2017/0623/c677-9202372-2_2.html
+  类型：主流媒体；可信度：B
+
+[0014 Simone Weil]
+- 标题：Remembering Simone Weil: The Price and the Purpose of Philosophy
+  URL：https://lareviewofbooks.org/article/remembering-simone-weil-price-purpose-philosophy/
+  类型：文学评论杂志；可信度：B
+
+[0015 Walter Benjamin]
+- 标题：Walter Benjamin's Grave — An excerpt（University of Chicago Press）
+  URL：https://press.uchicago.edu/Misc/Chicago/790045
+  类型：学术出版社；可信度：A
+- 标题：Walter Benjamin Memorial in Portbou（Atlas Obscura）
+  URL：https://www.atlasobscura.com/places/walter-benjamin-memorial
+  类型：文化网站；可信度：B
+
+[0016 Homer]
+- 标题：The pretended tomb of Homer（C.G. Heyne）
+  URL：https://archive.org/details/bib_fict_5544327/bib_fict_5544327
+  类型：学术专著；可信度：A
+- 标题：Place（ToposText，伊奥斯荷马墓）
+  URL：https://topostext.org/place/368253FPsa
+  类型：地理数据库；可信度：B
+
+[0017 Sappho]
+- 标题：La tumba de Safo de Lesbos, un misterio de la arqueología
+  URL：http://historia.nationalgeographic.com.es/a/tumba-safo-lesbos-misterio-arqueologia_25735
+  类型：主流媒体；可信度：B
+- 标题：Sappho（Loeb Classical Library）
+  URL：https://www.loebclassics.com/display/sappho-testimonia/1982/pb_LCL142.27.xml
+  类型：古典文献库；可信度：A
+
+[0018 Ovid]
+- 标题：Ovid's Tombs: Afterlives of the Poetic Corpus
+  URL：https://classicalstudies.org/ovid%E2%80%99s-tombs-afterlives-poetic-corpus
+  类型：学会；可信度：A
+- 标题：MAY END DISPUTE OVER OVID'S TOMB（New York Times, 1931）
+  URL：https://www.nytimes.com/1931/11/01/archives/may-end-dispute-over-ovids-tomb-rumanian-cryptologist-asserts.html
+  类型：历史报纸；可信度：B
+
+[0019 Kalidasa]
+- 标题：Kalidasa（Encyclopaedia Britannica）
+  URL：https://www.britannica.com/biography/Kalidasa
+  类型：百科；可信度：A
+- 标题：Kalidasa（Wikipedia，葬地不明）
+  URL：https://en.wikipedia.org/w/index.php?diff=319535758
+  类型：百科；可信度：B
+
+[0020 Murasaki Shikibu]
+- 标题：Murasaki Shikibu（Gale）
+  URL：https://go.gale.com/ps/i.do?id=GALE%7CCX3426200079
+  类型：百科；可信度：B
+- 标题：Q&Aで知る紫式部（和樂web）
+  URL：https://intojapanwaraku.com/culture/223142/
+  类型：文化网站；可信度：C
+
+[0021 Qu Yuan]
+- 标题：屈原墓（中文维基百科）
+  URL：https://zh.m.wikipedia.org/wiki/屈原墓
+  类型：百科；可信度：B
+- 标题：千古屈原墓 溯源疑冢说（汨罗新闻网）
+  URL：https://miluo-xhncloud.voc.com.cn/content/1285292
+  类型：地方媒体；可信度：C
+
+[0022 Villon]
+- 标题：Who was François Villon, the cursed poet of the Middle Ages?
+  URL：https://www.ccfs-sorbonne.fr/en/who-was-francois-villon-medieval-poet/
+  类型：学术机构；可信度：B
+- 标题：R.L. Stevenson, François Villon（Wikisource）
+  URL：https://en.wikisource.org/wiki/Familiar_Studies_of_Men_and_Books/Fran%C3%A7ois_Villon,_Student,_Poet,_and_Housebreaker
+  类型：文学论著；可信度：A
+
+[0023 Walther von der Vogelweide]
+- 标题：Walther von der Vogelweide（讲义 PDF）
+  URL：https://www.einladung-zur-literaturwissenschaft.de/2-4-walther-von-der-vogelweidec594.pdf
+  类型：学术讲义；可信度：B
+
+[0024 Marlowe]
+- 标题：Deptford（Wikipedia，载其无名墓）
+  URL：https://en.m.wikipedia.org/w/index.php?diff=1171541483
+  类型：百科；可信度：B
+- 标题：AN HISTORIC CHURCH（Papers Past, 1904）
+  URL：https://paperspast.natlib.govt.nz/newspapers/CHP19040726.2.13.3
+  类型：历史报纸；可信度：B
+
+[0025 Cervantes]
+- 标题：Molière, La Fontaine…（Marianne，综述多名法国作家葬地）
+  URL：https://www.marianne.net/societe/moliere-la-fontaine-louise-labe-apres-du-bellay-ces-auteurs-et-poetes-dont-on-cherche-encore-la-sepulture
+  类型：主流媒体；可信度：B
+
+[0026 Zora Neale Hurston]
+- 标题：Zora Neale Hurston: She was a plain Jane…（Palm Beach Post）
+  URL：https://www.palmbeachpost.com/story/news/2012/03/31/zora-neale-hurston-she-was/7871975007/
+  类型：主流媒体；可信度：B
+
+[0027 Lorca]
+- 标题：Spain: Search resumes for poet Lorca's burial place（AP News）
+  URL：https://apnews.com/international-general-news-ed4f6867bd974870acedbcdf0eb7d549
+  类型：通讯社；可信度：A
+- 标题：Ian Gibson: Encontrar a Lorca…（EFE）
+  URL：https://efe.com/cultura/2026-05-22/ian-gibson-encontrar-lorca-seria-simbolo-reconciliacion/
+  类型：通讯社；可信度：B
+
+[0028 Saint-Exupéry]
+- 标题：Clues to the Mystery of a Writer Pilot Who Disappeared（New York Times, 2008）
+  URL：https://www.nytimes.com/2008/04/11/world/europe/11exupery.html
+  类型：主流媒体；可信度：A
+- 标题：Researchers solve 60-year mystery（ABC News）
+  URL：https://www.abc.net.au/news/2004-04-07/researchers-solve-60-year-mystery/165962
+  类型：主流媒体；可信度：B
+
+[0029 Mandelstam]
+- 标题：Тайна владивостокской Транзитки（PrimaMedia）
+  URL：https://primamedia.ru/news/483800/
+  类型：地方媒体；可信度：B
+- 标题：Энциклопедия Санкт-Петербурга（曼德尔施塔姆条目）
+  URL：https://www.encspb.ru/object/2860462415
+  类型：地方百科；可信度：B
+
+[0030 Babel]
+- 标题：Isaac Babel（Wikipedia）
+  URL：https://en.wikipedia.org/wiki/Isaac_Babel?ns=0&oldid=1124814675
+  类型：百科；可信度：B
+- 标题：70 let od popravy Isaaka Babela（iROZHLAS）
+  URL：https://ocwvftsahnqowhgrppja.irozhlas.cz/kultura_literatura/70-let-od-popravy-isaaka-babela_201103171429_lbrustik
+  类型：主流媒体；可信度：B
+
+[0031 Gumilev]
+- 标题：Могила Николая Гумилева неизвестна（CBSMP）
+  URL：http://cbsmp.ru/?article_id=133207
+  类型：文化机构；可信度：B
+- 标题：100-летие расстрела поэта Гумилева…（МК）
+  URL：https://www.mk.ru/culture/2021/08/29/100letie-rasstrela-poeta-gumileva-v-rossii-predpochli-ne-zametit.html
+  类型：主流媒体；可信度：B
+
+[0032 Robert Musil]
+- 标题：Robert Musil, Berühmter österreichischer Dichter…
+  URL：https://www.eisenwurzen.info/robert-musil-beruehmter-oesterreichischer-dichter-verbrachte-die-jugend-in-steyr/
+  类型：地方文化网站；可信度：C
+
+[0033 Jakob van Hoddis]
+- 标题：Jakob van Hoddis（德语维基百科）
+  URL：https://de.wikipedia.org/api/rest_v1/page/html/Jakob_van_Hoddis
+  类型：百科；可信度：B
+- 标题：Gedenktafeln in Berlin: Jakob van Hoddis
+  URL：https://www.gedenktafeln-in-berlin.de/gedenktafeln/detail/jakob-van-hoddis/230
+  类型：纪念机构；可信度：B
+
+[0034 Anne Bradstreet]
+- 标题：The burial site for America's first published poet remains a mystery
+  URL：https://www.bangordailynews.com/2019/03/27/news/the-burial-site-for-americas-first-published-poet-remains-a-mystery/
+  类型：主流媒体；可信度：B
+
+[0035 Louis Pergaud]
+- 标题：À la recherche de Louis Pergaud（L'Est Républicain）
+  URL：https://www.estrepublicain.fr/loisirs/2015/04/07/a-la-recherche-de-louis-pergaud
+  类型：主流媒体；可信度：B
+
+[0036 Camões]
+- 标题：Molière, La Fontaine…（Marianne，含 Camões）
+  URL：https://www.marianne.net/societe/moliere-la-fontaine-louise-labe-apres-du-bellay-ces-auteurs-et-poetes-dont-on-cherche-encore-la-sepulture
+  类型：主流媒体；可信度：B
+
+[0037 Rembrandt]
+- 标题：Why Rembrandt's The Night Watch is still a mystery（BBC Culture）
+  URL：https://www.bbc.com/culture/article/20190214-does-rembrandts-the-night-watch-reveal-a-murder-plot
+  类型：主流媒体；可信度：A
+- 标题：Westerkerk（Frommer's）
+  URL：https://www.frommers.com/destinations/amsterdam/attractions/westerkerk/
+  类型：旅游指南；可信度：C
+
+[0038 Vermeer]
+- 标题：Vermeer's Grave（Atlas Obscura）
+  URL：https://www.atlasobscura.com/places/johannes-vermeer-grave-netherlands
+  类型：文化网站；可信度：B
+- 标题：Vermeer's Delft: The Oude and Nieuwe Kerk（Essential Vermeer）
+  URL：http://www.essentialvermeer.com/delft/delft_today/oude_and_nieuwe.html
+  类型：专题研究网站；可信度：B
+
+[0039 Goya]
+- 标题：La rocambolesque histoire des restes de Goya（Retronews）
+  URL：https://www.retronews.fr/arts/long-format/2018/07/13/la-rocambolesque-histoire-des-restes-de-goya
+  类型：主流媒体；可信度：B
+- 标题：Oscuro y lucientes… la historia de la cabeza perdida de Goya（RTVE）
+  URL：https://www.rtve.es/play/noticias/20181116/oscuro-lucientes-historia-cabeza-perdida-goya/1839142.shtml
+  类型：主流媒体；可信度：B
+
+[0040 Vivaldi]
+- 标题：Antonio Vivaldi (1678–1741)（Classic FM）
+  URL：https://www.classicfm.com/composers/vivaldi/
+  类型：主流媒体；可信度：B
+- 标题：Vivaldi: The Four Seasons at St. Charles's Church（Classictic）
+  URL：https://www.classictic.com/en/city/vienna-t1/vivaldi-the-four-seasons-at-st-charless-church/15012/
+  类型：文化网站；可信度：C
+
+[0041 Monteverdi]
+- 标题：Grazie mille, maestro: Monteverdi's Venice（The Guardian）
+  URL：https://www.theguardian.com/travel/2017/apr/09/grazie-mille-maestro-monteverdi-venice-travel
+  类型：主流媒体；可信度：A
+- 标题：Monteverdi e Venezia（Ca' Foscari）
+  URL：https://iris.unive.it/retrieve/e4239ddc-7e14-7180-e053-3705fe0a3322/
+  类型：学术机构；可信度：A
+
+[0042 Josquin des Prez]
+- 标题：The Musical Mysteries of Josquin（The New Yorker）
+  URL：https://www.newyorker.com/magazine/2021/06/21/the-musical-mysteries-of-josquin
+  类型：主流媒体；可信度：A
+- 标题：Mort de Josquin Desprez（France Mémoire）
+  URL：https://www.france-memoire.fr/mort-de-josquin-desprez/
+  类型：文化机构；可信度：B
+
+[0043 Euclid]
+- 标题：Euclid（Complete Dictionary of Scientific Biography / MacTutor）
+  URL：https://mathshistory.st-andrews.ac.uk/DSB/Euclid.pdf
+  类型：学术参考；可信度：A
+- 标题：Euclid（Wolfram ScienceWorld）
+  URL：https://scienceworld.wolfram.com/biography/Euclid.html
+  类型：学术参考；可信度：B
+
+[0044 Ptolemy]
+- 标题：Claudius Ptolemy（Gems of Alexandria）
+  URL：https://gemsofalexandria.home.blog/2019/02/06/claudius-ptolemy/
+  类型：专题网站；可信度：C
+- 标题：Ptolemy（Wikipedia）
+  URL：https://en.wikipedia.org/api/rest_v1/page/pdf/Ptolemy
+  类型：百科；可信度：B
+
+[0045 Giordano Bruno]
+- 标题：Bruno, Giordano（Treccani）
+  URL：https://www.treccani.it/enciclopedia/giordano-bruno_(Enciclopedia-dei-ragazzi)/
+  类型：权威百科；可信度：A
+- 标题：Giordano Bruno（Oxford Bibliographies, Hilary Gatti）
+  URL：https://www.oxfordbibliographies.com/display/document/obo-9780195399301/obo-9780195399301-0210.xml
+  类型：学术参考；可信度：A
+
+[0046 Lavoisier]
+- 标题：Errancis Cemetery（Wikipedia）
+  URL：https://en.m.wikipedia.org/wiki/Errancis_Cemetery
+  类型：百科；可信度：B
+- 标题：Charnier des exécutions de la Concorde; 1119 personnes
+  URL：https://parisrevolutionnaire.org/charnier-des-executions-de-la-concorde-1119-personnes-RSawwG/
+  类型：专题历史网站；可信度：B
+
+[0047 Einstein]
+- 标题：爱因斯坦遗言:不搞葬礼,不建坟墓,不立纪念碑（中新网）
+  URL：https://www.chinanews.com/cul/news/2009/11-05/1949384.shtml
+  类型：主流媒体；可信度：B
+- 标题：Albert Einstein - Wikipedia - Death
+  URL：https://en.m.wikipedia.org/w/index.php?title=Albert_Einstein&oldid=1237695625
+  类型：百科；可信度：B
+
+[0048 Turing]
+- 标题：Alan Turing - Wikipedia - Death
+  URL：https://en.wikipedia.org/w/index.php?title=Alan_Turing&oldid=844258302
+  类型：百科；可信度：B
+- 标题：Woking, Surrey（Mathematical Gazetteer）
+  URL：https://mathshistory.st-andrews.ac.uk/Gaz/Woking/
+  类型：学术参考；可信度：A
+
+[0049 Tesla]
+- 标题：Museum – Nikola Tesla Museum
+  URL：https://tesla-museum.org/en/extraordinary-world/museum/
+  类型：官方博物馆；可信度：A
+- 标题：Serbian activists vow to defend Nikola Tesla's urn（BBC）
+  URL：https://www.bbc.com/news/blogs-news-from-elsewhere-40171776
+  类型：主流媒体；可信度：A
+
+[0050 Gutenberg]
+- 标题：Gutenberg's final years（Gutenberg-Gesellschaft）
+  URL：https://www.gutenberg-gesellschaft.de/en/johannes-gutenberg/gutenbergs-final-years/
+  类型：官方学会；可信度：A
+- 标题：How a German city changed how we read（BBC Travel）
+  URL：https://www.bbc.com/travel/article/20180507-how-a-german-city-changed-how-we-read
+  类型：主流媒体；可信度：B
+
+[0051 Genghis Khan]
+- 标题：Genghis Khan's burial place is a mystery（National Geographic）
+  URL：https://www.nationalgeographic.com/history/article/genghis-khan-tomb-location
+  类型：主流媒体；可信度：A
+- 标题：成吉思汗王陵之迷（新浪新闻）
+  URL：http://news.sina.com.cn/o/2004-06-18/15452844666s.shtml
+  类型：主流媒体；可信度：B
+
+[0052 Attila]
+- 标题：The Burial of Attila（Hungarian Review）
+  URL：http://www.hungarianreview.hu/article/20120123_the_burial_of_attila
+  类型：主流媒体；可信度：B
+- 标题：TREASURE OF ATTILA（Papers Past, 1928）
+  URL：https://paperspast.natlib.govt.nz/newspapers/AG19280313.2.65
+  类型：历史报纸；可信度：B
+
+[0053 Alaric]
+- 标题：History of the City of Rome in the Middle Ages（Cambridge）
+  URL：https://www.cambridge.org/core/books/history-of-the-city-of-rome-in-the-middle-ages/
+  类型：学术专著；可信度：A
+- 标题：On the Trail of a King's Treasure（Papers Past, 1937）
+  URL：https://paperspast.natlib.govt.nz/newspapers/FRTIM19370903.2.35
+  类型：历史报纸；可信度：B
+
+[0054 Hannibal]
+- 标题：HANNİBAL'İN MEZARI（Belleten）
+  URL：https://belleten.gov.tr/eng/full-text/3456/tur
+  类型：学术期刊；可信度：A
+- 标题：The Death of Hannibal（Dickinson College）
+  URL：https://dcc.dickinson.edu/sites/default/files/Nepos-Hannibal-Excerpts-Death.pdf
+  类型：古典文献；可信度：A
+
+[0055 Spartacus]
+- 标题：Spartacus（Oxford Classical Dictionary）
+  URL：https://academic.oup.com/edited-volume/61673/chapter-abstract/550498571
+  类型：权威百科；可信度：A
+- 标题：Spartacus（Wikipedia）
+  URL：https://en.m.wikipedia.org/wiki/Sparticus
+  类型：百科；可信度：B
+
+[0056 Alexander the Great]
+- 标题：Où est passée la dépouille d'Alexandre le Grand ?（National Geographic France）
+  URL：https://www.nationalgeographic.fr/histoire/legendes-antiquite-egypte-macedoine-grece-ou-est-passee-la-depouille-alexandre-le-grand-conquerant
+  类型：主流媒体；可信度：A
+- 标题：TOMB OF ALEXANDER THE GREAT, LONG LOST（New York Times, 1930）
+  URL：https://www.nytimes.com/1930/07/20/archives/tomb-of-alexander-the-great-long-lost-to-be-sought-anew-where.html
+  类型：历史报纸；可信度：B
+
+[0057 Cleopatra]
+- 标题：Cleopatra VII and the Strategic Concealment of Her Tomb（Zenodo）
+  URL：https://zenodo.org/records/19781935
+  类型：学术论文；可信度：A
+- 标题：A team went searching for Cleopatra's lost tomb（National Geographic）
+  URL：https://www.nationalgeographic.com/history/article/cleopatra-tomb-port-taposiris-magna
+  类型：主流媒体；可信度：A
+
+[0058 Sun Tzu]
+- 标题：孙子千问（身世篇）终老何处（孙武研究网）
+  URL：https://www.sunzistudies.com/shownews.asp?id=991
+  类型：专题网站；可信度：C
+- 标题：孙子大冢的湮灭和寻访（学术 PDF）
+  URL：http://wuculture.net/Files/cnki/1597/
+  类型：学术论文；可信度：B
+
+[0059 Joan of Arc]
+- 标题：English Join French in Tribute to Joan of Arc…（New York Times, 1931）
+  URL：https://www.nytimes.com/1931/05/31/archives/english-join-french-in-tribute-to-joan-of-arc-on-spot-where-she-was.html
+  类型：历史报纸；可信度：B
+- 标题：The Story of Joan of Arc（Google Books）
+  URL：https://books.google.com.vn/books?pg=PA176&lr=&id=f74vAAAAMAAJ
+  类型：图书；可信度：B
+
+[0060 Anne Boleyn]
+- 标题：The Tower from Within（archive.org）
+  URL：https://www.archive.org/download/towerfromwithi00youn/towerfromwithi00youn.pdf
+  类型：史料；可信度：A
+- 标题：Anne Boleyn（Historic Royal Palaces）
+  URL：https://cms.hrp.org.uk/tower-of-london/history-and-stories/anne-boleyn/
+  类型：官方机构；可信度：A
+
+[0061 Cromwell]
+- 标题：Cromwell's head（Lords Library）
+  URL：https://lordslibrary.koha-ptfs.co.uk/cgi-bin/koha/opac-detail.pl?biblionumber=90113
+  类型：图书馆书目；可信度：B
+- 标题：Death Mask of Oliver Cromwell（Fitzwilliam Museum）
+  URL：http://beta.fitz.ms/explore-our-collection/highlights/M2-1912
+  类型：博物馆；可信度：A
+
+[0062 William Wallace]
+- 标题：Wallace, the hero of Scotland（James Paterson）
+  URL：https://babel.hathitrust.org/cgi/ssd?id=bc.ark%3A%2F13960%2Ft4vh91w7p
+  类型：史料；可信度：B
+- 标题：After 700 years, Braveheart's spirit to have symbolic burial（Independent）
+  URL：https://www.independent.co.uk/news/uk/this-britain/after-700-years-braveheart-s-spirit-to-have-symbolic-burial-84696.html
+  类型：主流媒体；可信度：B
+
+[0063 Thomas Paine]
+- 标题：Paine Tombstone Uncovered…（New York Times, 1976）
+  URL：https://www.nytimes.com/1976/07/19/archives/paine-tombstone-uncovered-upstate-revives-mystery-about-pamphleteer.html
+  类型：主流媒体；可信度：A
+- 标题：A 'Grand Ossification': William Cobbett…（Taylor & Francis）
+  URL：https://www.taylorfrancis.com/chapters/edit/10.4324/9781315259413-3/
+  类型：学术专著章节；可信度：A
+
+[0064 Maxim Gorky]
+- 标题：The final days of Russian writers: Maxim Gorky（Russia Beyond）
+  URL：https://www.rbth.com/literature/2014/07/13/the_final_days_of_russian_writers_maxim_gorky_38129.html
+  类型：主流媒体；可信度：B
+- 标题：Большая российская энциклопедия（高尔基）
+  URL：https://old.bigenc.ru/pdf/2372333
+  类型：权威百科；可信度：A
+
+[0065 Amelia Earhart]
+- 标题：What Happened to Amelia Earhart?（Yahoo News）
+  URL：https://malaysia.news.yahoo.com/happened-amelia-earhart-inside-decades-100000749.html
+  类型：主流媒体；可信度：B
+- 标题：Amelia Earhart（Wikipedia）
+  URL：https://en.m.wikipedia.org/w/index.php?title=Amelia_Earhart&oldid=543230969
+  类型：百科；可信度：B
+
+[U001 Leonardo]
+- 标题：Leonardo da Vinci and his works（archive.org）
+  URL：https://archive.org/stream/leonardodavincih00heatrich/leonardodavincih00heatrich_djvu.txt
+  类型：史料；可信度：A
+- 标题：Leonardo Project Progress Report（2015）
+  URL：https://theleonardodnaproject.org/wp-content/uploads/2017/05/Leonardo-Project-Annual-Report-Nov-2015_FINAL.pdf
+  类型：科研报告；可信度：B
+
+[U002 Caravaggio]
+- 标题：Unearthing Doubts About Caravaggio's Remains（New York Times, 2010）
+  URL：https://www.nytimes.com/2010/07/05/world/europe/05italy.html
+  类型：主流媒体；可信度：A
+- 标题：Caravaggio: ricercatori confermano…（Swissinfo）
+  URL：https://www.swissinfo.ch/ita/caravaggio-ricercatori-confermano-trovati-i-suoi-resti/9115150
+  类型：主流媒体；可信度：B
+
+[U003 Thomas Becket]
+- 标题：Historical memorials of Canterbury（archive.org）
+  URL：https://archive.org/stream/cu31924028165912/cu31924028165912_djvu.txt
+  类型：史料；可信度：A
+- 标题：The destroyed shrine of St Thomas Becket（Cambridge University Library）
+  URL：https://exhibitions.lib.cam.ac.uk/reformation/artifacts/the-destroyed-shrine-of-st-thomas-becket/
+  类型：学术机构；可信度：A
+
+[U004 Mayakovsky]
+- 标题：Похороны Владимира Маяковского（Ritual.ru）
+  URL：https://ritual.ru/poleznaya-informacia/articles/pokhorony-vladimira-mayakovskogo/
+  类型：专题网站；可信度：C
+- 标题：Владимир Владимирович Маяковский（РГБС）
+  URL：https://rgbs.ru/tiflology/pubs/vladimir-vladimirovich-mayakovskiy/
+  类型：图书馆；可信度：B
+
+[U005 Tsvetaeva]
+- 标题：Последняя тайна поэта… могилу Марины Цветаевой（АиФ Казань）
+  URL：https://kazan.aif.ru/culture/poslednyaya-tayna-poeta-v-elabuge-vnov-ishchut-mogilu-mariny-cvetaevoy
+  类型：主流媒体；可信度：B
+- 标题：Могила Цветаевой: хроника несостоявшейся сенсации（РТ）
+  URL：https://rt-online.ru/news/mogila-cvetaevoi-xronika-nesostoiavseisia-sensacii-548790
+  类型：主流媒体；可信度：B
+
+================================================================================
+
+[0066 George Orwell]
+- 标题：Grave of George Orwell（SHIMMER 影像档案）
+  URL：https://shimmer.shu.ac.uk/luna/servlet/detail/SHU~3~3~592751~168813:Grave-of-George-Orwell
+  类型：影像档案；可信度：A
+
+[0067 Catullus]
+- 标题：Catullus（Wikipedia）
+  URL：https://en.wikipedia.org/w/index.php?title=Catullus&oldid=1210274023
+  类型：百科；可信度：B
+- 标题：КАТУЛЛ, ГАЙ ВАЛЕРИЙ（Krugosvet）
+  URL：https://www.krugosvet.ru/enc/kultura_i_obrazovanie/literatura/KATULL_GA_VALERI.html
+  类型：百科；可信度：B
+
+[0068 Petronius]
+- 标题：Petronius Arbiter（匈牙利语维基百科）
+  URL：http://hu.wikipedia.org/api/rest_v1/page/pdf/Petronius_Arbiter
+  类型：百科；可信度：B
+
+[0069 Thales]
+- 标题：Burying A Sage: The Heroon Of Thales（OpenEdition / Herda）
+  URL：https://books.openedition.org/ifeagd/pdf/2156
+  类型：学术专著章节；可信度：A
+
+[0070 Democritus]
+- 标题：Diogenes Laertius, Vitae philosophorum 9.7.36-9.7.40（Perseus）
+  URL：http://cts.perseids.org/read/greekLit/tlg0004/tlg001/perseus-eng2/9.7.36-9.7.40
+  类型：古典文献库；可信度：A
+
+[0071 Plotinus]
+- 标题：Plotinus - Life in Rome（Encyclopaedia Britannica）
+  URL：https://www.britannica.com/biography/Plotinus/Life-in-Rome
+  类型：百科；可信度：A
+
+[0072 William of Ockham]
+- 标题：Gedenktafel - Wilhelm von Ockham（慕尼黑市史）
+  URL：https://b.stadtgeschichte-muenchen.de/sehenswert/d_sehenswert.php?id=6766
+  类型：地方史志；可信度：A
+
+[0073 Condorcet]
+- 标题：Transfert au Panthéon des cendres de Condorcet（法国参议院）
+  URL：https://www.senat.fr/questions/base/1989/qSEQ890705821.html
+  类型：官方机构；可信度：A
+- 标题：Marquis de Condorcet（Wikipedia）
+  URL：https://en.wikipedia.org/w/index.php?diff=1370225916
+  类型：百科；可信度：B
+
+[0074 Hippocrates]
+- 标题：La route de Larisa à Gyrton… à la recherche du tombeau d'Hippocrate（Helly）
+  URL：https://www.hisoma.mom.fr/bhelly/pdf/BH131.pdf
+  类型：学术论文；可信度：A
+
+[0075 Galen]
+- 标题：Galeno（Treccani）
+  URL：https://www.treccani.it/enciclopedia/galeno_%28Dizionario-di-Medicina%29/
+  类型：权威百科；可信度：A
+- 标题：Sul supposto sepolcro di Galeno alla Cannita（Amari, Wellcome）
+  URL：https://content.www.wellcomecollection.org/works/cjckv2jm/items?canvas=11
+  类型：史料；可信度：B
+
+[0076 Eratosthenes]
+- 标题：Eratosthenes（Complete Dictionary of Scientific Biography）
+  URL：https://mathshistory.st-andrews.ac.uk/DSB/Eratosthenes.pdf
+  类型：学术参考；可信度：A
+
+[0077 Hipparchus]
+- 标题：Hipparchus（Find a Grave，葬地不详）
+  URL：https://www.findagrave.com/memorial/144300216/hipparchus
+  类型：纪念数据库；可信度：C
+
+[0078 al-Khwarizmi]
+- 标题：نابغهای که پایههای علم جبر…（CHTN）
+  URL：https://www.chtn.ir/news/1405042201488/
+  类型：文化遗产机构；可信度：B
+- 标题：Al-Khwarizmi — The Man Who Invented Algebra（HistorIQly）
+  URL：https://chronicles.historiqly.com/chronicles/al-khwarizmi/
+  类型：专题网站；可信度：C
+
+[0079 Robespierre]
+- 标题：Cimetière des Errancis（法语维基百科）
+  URL：https://fr.wikipedia.org/wiki/Cimetiere_des_Errancis
+  类型：百科；可信度：B
+- 标题：Charnier des exécutions de la Concorde
+  URL：https://parisrevolutionnaire.org/charnier-des-executions-de-la-concorde-1119-personnes-RSawwG/
+  类型：专题历史网站；可信度：B
+
+[0080 Rasputin]
+- 标题：Rasputin, Grigorij Efimovič（Treccani）
+  URL：https://www.treccani.it/enciclopedia/grigorij-efimovic-rasputin/
+  类型：权威百科；可信度：A
+- 标题：THE END OF RASPUTIN（Papers Past, 1917）
+  URL：https://paperspast.natlib.govt.nz/newspapers/AG19170417.2.23.2
+  类型：历史报纸；可信度：B
+
+[0081 Aristarchus of Samos]
+- 标题：Aristarchus of Samos, the ancient Copernicus（T.L. Heath）
+  URL：http://archive.org/download/aristarchus-of-samos-the-ancient-copernicus-1913/Aristarchus%20of%20Samos%20%20%28310%20-%20230%20BC%29.pdf
+  类型：学术专著；可信度：A
+
+[0082 Masaccio]
+- 标题：Masaccio, morte senza verità（La Nazione）
+  URL：https://www.lanazione.it/firenze/cronaca/masaccio-morte-senza-verita-il-0fe97ac5
+  类型：主流媒体；可信度：B
+- 标题：1911 Encyclopædia Britannica/Masaccio（Wikisource）
+  URL：https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Masaccio
+  类型：百科；可信度：B
+
+[0083 Van Gogh]
+- 标题：在凡高墓前（光明网）
+  URL：https://www.gmw.cn/01gmrb/1998-02/26/GB/17615%5eGM7-2607.HTM
+  类型：主流媒体；可信度：B
+- 标题：Waarom is Theo van Gogh opnieuw begraven in Auvers?（凡高村）
+  URL：http://www.vangoghvillagenuenen.nl/media/447770/
+  类型：专题网站；可信度：C
+
+[0084 Domenico Scarlatti]
+- 标题：¿Dónde está el cadáver de Scarlatti?（El Confidencial）
+  URL：https://www.elconfidencial.com/espana/madrid/2023-11-12/donde-esta-cadavez-scarlatti_3770476/
+  类型：主流媒体；可信度：B
+
+[0085 Freddie Mercury]
+- 标题：Freddie Mercury's fiancée Mary Austin…（Gold Radio）
+  URL：https://www.goldradio.com/artists/queen/freddie-mercury-ashes-location-mary-austin/
+  类型：媒体；可信度：B
+- 标题：Freddie Mercury's ashes…（Mirror）
+  URL：https://www.mirror.co.uk/3am/celebrity-news/freddie-mercurys-ashes-buried-secret-22347517
+  类型：媒体；可信度：B
+
+[0086 David Bowie]
+- 标题：Details of David Bowie's Will Revealed（Exclaim!）
+  URL：https://exclaim.ca/music/article/details_of_david_bowies_will_revealed
+  类型：媒体；可信度：B
+- 标题：Kein Grab für David Bowie（Bunte）
+  URL：https://www.bunte.de/stars/10-todestag-von-david-bowie-69-deshalb-gibt-es-kein-grab-der-musiklegende_28d956b4-3bb1-4ce1-9baa-a56c847696cb.html
+  类型：媒体；可信度：B
+
+[0087 John Lennon]
+- 标题：John Lennon - Wikipedia - Death
+  URL：https://en.m.wikipedia.org/w/index.php?title=John_Lennon&oldid=893045122
+  类型：百科；可信度：B
+- 标题：Wo liegt John Lennon begraben?（Rolling Stone Deutschland）
+  URL：https://www.rollingstone.de/wo-liegt-john-lennon-begraben-2679719/
+  类型：媒体；可信度：B
+
+[0088 Janis Joplin]
+- 标题：Janis Joplin（Find a Grave）
+  URL：https://www.findagrave.com/memorial/555/janis_joplin
+  类型：纪念数据库；可信度：C
+
+[0089 Vlad the Impaler]
+- 标题：Vlad the Impaler's thirst for blood…（National Geographic）
+  URL：https://www.nationalgeographic.com/history/history-magazine/article/vlad-the-impalers-thirst-for-blood-was-one-inspiration-behind-count-dracula
+  类型：主流媒体；可信度：A
+- 标题：Noi ipoteze despre mormântul lui Vlad Ţepeş（Adevărul）
+  URL：https://adevarul.ro/stiri-locale/targoviste/noi-ipoteze-despre-mormantul-lui-vlad-tepes-1602552.html
+  类型：主流媒体；可信度：B
+
+[0090 Harold Godwinson]
+- 标题：Hastings: The Aftermath（Marc Morris）
+  URL：http://www.marcmorris.org.uk/2013/10/hastings-aftermath.html
+  类型：历史学者博客；可信度：B
+- 标题：Harold Godwinson（Wikipedia）
+  URL：https://en.m.wikipedia.org/wiki/King_Harold_II
+  类型：百科；可信度：B
+
+[0091 William the Conqueror]
+- 标题：Abbey of Saint-Étienne, Caen（Wikipedia）
+  URL：https://en.m.wikipedia.org/wiki/Abbey_of_Saint-%C3%89tienne,_Caen
+  类型：百科；可信度：B
+
+[0092 Túpac Amaru II]
+- 标题：Túpac Amaru II（Wikipedia）
+  URL：https://en.wikipedia.org/wiki/Tupac_Amaru_II
+  类型：百科；可信度：B
+- 标题：18 DE MAYO DE 1781 EJECUCIÓN DE THUPA AMARO II（CEHMP）
+  URL：https://cehmp.org.pe/18-de-mayo-de-1781-ejecucion-de-thupa-amaro-ii/
+  类型：研究机构；可信度：B
+
+[0093 Crazy Horse]
+- 标题：Honoring Warriors From Both the Past and the Present（New York Times）
+  URL：https://www.nytimes.com/2006/06/10/us/honoring-warriors-from-both-the-past-and-the-present.html
+  类型：主流媒体；可信度：A
+- 标题：Crazy Horse（德语维基百科）
+  URL：https://de.wikipedia.org/wiki/Crazy_Horse
+  类型：百科；可信度：B
+
+[0094 Buddha]
+- 标题：Buddha - Relics（Encyclopaedia Britannica）
+  URL：https://www.britannica.com/biography/Buddha-founder-of-Buddhism/The-Buddhas-relics
+  类型：百科；可信度：A
+- 标题：The Tradition about the Corporeal Relics of Buddha（JRAS, Cambridge）
+  URL：https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/xxix-the-tradition-about-the-corporeal-relics-of-buddha/E9B931A03D0CB831D5518BA83A2F67B6
+  类型：学术期刊；可信度：A
+
+[0095 Bertrand Russell]
+- 标题：Bertrand Russell Cremated（New York Times, 1970）
+  URL：https://www.nytimes.com/1970/02/06/archives/bertrand-russell-cremated.html
+  类型：历史报纸；可信度：A
+- 标题：Penrhyndeudraeth, Gwynedd（Mathematical Gazetteer）
+  URL：https://mathshistory.st-andrews.ac.uk/Gaz/Penrhyndeudraeth/
+  类型：学术参考；可信度：B
+
+[0096 Montezuma II]
+- 标题：Moctezuma II（Wikipedia）
+  URL：https://en.wikipedia.org/w/index.php?diff=1227133334
+  类型：百科；可信度：B
+- 标题：Letters of Cortes to Emperor Charles V（Wikisource）
+  URL：https://en.m.wikisource.org/wiki/Page:Letters_of_Cortes_to_Emperor_Charles_V_-_Vol_1.djvu/377
+  类型：一级史料；可信度：A
+
+================================================================================
